@@ -24,11 +24,11 @@ Todas las ideas integran elementos de **IA aplicada**, modelos de negocio sosten
 **Alerta360** es una red ciudadana en tiempo real que permite compartir alertas de seguridad, infraestructura y comunicación vecinal. Integra **Inteligencia Artificial** para analizar patrones de riesgo, mejorar la precisión de las alertas y fortalecer la respuesta comunitaria.
 
 ### 🎯 Propuesta de Valor
-La aplicación busca empoderar a las comunidades mediante **información colaborativa geolocalizada**, **IA predictiva** y **comunicación entre vecinos**.
+La aplicación busca empoderar a las comunidades mediante información colaborativa geolocalizada, IA que traduce el reporte en un Resumen de Riesgo inmediato, y comunicación entre vecinos.
 
 | Funcionalidad Clave | Herramienta | Impacto en la Comunidad |
 |:---|:---|:---|
 | **Reporte Rápido y Geolocalizado** | Expo, Expo-Location, Supabase | Disminución del tiempo de respuesta ante incidentes. |
 | **Mapa Interactivo (Tipo Waze)** | Mapbox API | Aumenta la conciencia situacional y fomenta la prevención. |
-| **Clasificación Inteligente de Alertas** | API de IA (HuggingFace/OpenAI) | Garantiza la fiabilidad de la información mostrada. |
+| **Clasificación Inteligente y Resumen de Riesgo** | API de IA (HuggingFace/OpenAI) | Transforma la data cruda en información accionable y de alto valor. |
 | **Comunicación Vecinal** | Supabase Realtime | Fortalece el tejido social y la respuesta local. |
