@@ -10,3 +10,5 @@ Las historias de usuario guían el desarrollo, asegurando que las funcionalidade
 | **Moderador (o Usuario con Reputación)** | quiero **validar o comentar** las alertas cercanas, | para aumentar o disminuir la fiabilidad de la información. |
 | **Analista (o Líder Comunitario)** | quiero **ver un historial de incidentes** en mi barrio, | para entender los patrones de riesgo (horas, tipos de alerta) y tomar acciones preventivas. |
 | **Usuario** | quiero **autenticarme con un solo toque** usando Google o redes sociales, | para acceder al servicio de forma rápida y segura. |
+
+---
