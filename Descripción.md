@@ -20,17 +20,3 @@
 | Mapas | **Mapbox API (Free Tier)** | Visualización y geolocalización |
 | IA | **API ligera (HuggingFace o OpenAI)** | Clasificación automática de alertas |
 | Notificaciones | **Expo Notifications** | Envío de alertas en tiempo real |
-
----
-
-### 📊 Arquitectura básica
-```plaintext
-[ Usuario / App (Expo) ]
-          ↓
- [ API Supabase (Auth + CRUD de alertas) ]
-          ↓
- [ Base de datos PostgreSQL ]
-          ↓
- [ API de IA externa (clasificación de alertas) ]
-          ↓
- [ Mapbox API (geolocalización) ]
