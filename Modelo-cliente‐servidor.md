@@ -1,4 +1,4 @@
-## 🌐 Modelo Cliente-Servidor de Alerta360
+## Modelo Cliente-Servidor de Alerta360
 
 El sistema sigue una arquitectura robusta de **Cliente-Servidor** donde **Supabase** actúa como el *backend-as-a-service* centralizado, facilitando la comunicación entre la app, la base de datos y los servicios de terceros.
 
@@ -17,7 +17,7 @@ La siguiente figura ilustra las interacciones de los componentes principales de 
 
 ---
 
-### 🔄 Flujo Típico: Reporte de Alerta
+### Flujo Típico: Reporte de Alerta
 1.  **Solicitud de Alerta:** El **Cliente (App Expo)** envía una **Solicitud** (datos de la alerta) al **Servidor (Supabase)** a través de **HTTP/REST**.
 2.  **Proceso de Servidor:** El **Servidor** valida la solicitud, la registra en la **Base de Datos** (usando **SQL/REST**), y luego inicia la lógica de negocio.
 3.  **Llamada a Servicios Externos:** El **Servidor** invoca a la **IA API** y **Mapbox** (usando **HTTP/REST**) para obtener la clasificación de riesgo y la información geográfica precisa, antes de actualizar la alerta en la DB.
