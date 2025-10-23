@@ -1,10 +1,11 @@
-# Criterios de éxito
+# Criterios de éxito - Alerta360
 
-Los siguientes criterios de éxito determinan cuándo el proyecto cumple sus objetivos funcionales y de calidad.
+Los siguientes criterios de éxito definen cuándo una parte del proyecto cumple su propósito técnico y funcional.
 
 | Objetivo | Criterio de éxito | Indicador |
-|-----------|-------------------|-----------|
-| Envío de alertas en tiempo real | Las alertas se envían y reciben en menos de 2 segundos el 95% del tiempo. | Tiempo de respuesta del servidor |
-| Ubicación precisa | El margen de error de ubicación no supera los 30 metros. | Pruebas con GPS del dispositivo |
-| Verificación comunitaria | Al menos el 70% de alertas reciben validación de otros usuarios en menos de 10 minutos. | Métrica de interacción |
-| Satisfacción de usuarios | Promedio > 4/5 en encuestas internas sobre facilidad de uso. | Retroalimentación en app |
+|-----------|------------------|------------|
+| **Alertas en tiempo real** | Una alerta enviada debe recibirse en menos de 3 segundos el 95% del tiempo. | Métrica de latencia en backend y cliente. |
+| **Precisión de ubicación** | La ubicación del usuario debe tener un margen de error máximo de 30 metros. | Validación GPS y mapa. |
+| **Fiabilidad de alertas** | 90% de alertas verificadas correctamente por la comunidad o por IA. | Tasa de verificación cruzada. |
+| **Satisfacción de usuarios** | 80% de usuarios califican la app ≥4/5 en encuestas internas. | Promedio de puntuaciones y feedback. |
+| **Disponibilidad** | La aplicación debe estar disponible al menos el 99% del tiempo. | Logs de uptime del servicio. |
