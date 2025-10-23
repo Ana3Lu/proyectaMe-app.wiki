@@ -7,7 +7,7 @@
 - Visualizar alertas en un mapa (Mapbox).
 - Autenticación segura con correo o redes sociales (Supabase Auth).
 - Perfil básico de usuario (nombre, zona, contacto opcional).
-- IA que clasifica alertas por tipo (seguridad, infraestructura, clima) y sugiere las más relevantes por zona.
+- IA que genera un **Resumen de Riesgo** (texto corto y preventivo) a partir de la alerta y clasifica el incidente por tipo.
 - Notificaciones push locales para alertas cercanas.
 - Panel de comunidad por barrio (feed de alertas junto con comentarios).
 
@@ -18,5 +18,5 @@
 | Backend | **Supabase** | Autenticación, base de datos y API REST |
 | Base de datos | **PostgreSQL (en Supabase)** | Almacenamiento estructurado |
 | Mapas | **Mapbox API (Free Tier)** | Visualización y geolocalización |
-| IA | **API ligera (HuggingFace o OpenAI)** | Clasificación automática de alertas |
+| IA | **API ligera (HuggingFace o OpenAI)** | Clasificación automática de alertas y generación de resumen de riesgo. |
 | Notificaciones | **Expo Notifications** | Envío de alertas en tiempo real |
