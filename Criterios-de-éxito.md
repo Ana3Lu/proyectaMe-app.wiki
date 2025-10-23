@@ -4,8 +4,8 @@ Los siguientes criterios de éxito definen cuándo una parte del proyecto cumple
 
 | Objetivo | Criterio de éxito | Indicador |
 |-----------|------------------|------------|
-| **Alertas en tiempo real** | Una alerta enviada debe recibirse en menos de 3 segundos el 95% del tiempo. | Métrica de latencia en backend y cliente. |
-| **Precisión de ubicación** | La ubicación del usuario debe tener un margen de error máximo de 30 metros. | Validación GPS y mapa. |
-| **Fiabilidad de alertas** | 90% de alertas verificadas correctamente por la comunidad o por IA. | Tasa de verificación cruzada. |
-| **Satisfacción de usuarios** | 80% de usuarios califican la app ≥4/5 en encuestas internas. | Promedio de puntuaciones y feedback. |
-| **Disponibilidad** | La aplicación debe estar disponible al menos el 99% del tiempo. | Logs de uptime del servicio. |
+| Envío y recepción de alertas | Una alerta debe recibirse en menos de **4 segundos** el 90% del tiempo. | Latencia medida en Supabase y cliente. |
+| Precisión de ubicación | Margen de error de máximo **40 metros** en la ubicación. | Validación GPS. |
+| Verificación de alertas | Al menos **80%** de las alertas deben tener validación por usuarios o IA. | Tasa de verificación cruzada. |
+| Estabilidad del sistema | La app debe tener una disponibilidad de **99%** en Supabase. | Logs de uptime. |
+| Usabilidad | **80%** de usuarios califican la app ≥4/5 en encuestas internas. | Feedback del usuario. |
