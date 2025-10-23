@@ -7,9 +7,10 @@
 | **RF01** | **Autenticación Multi-método** | El sistema debe permitir a los usuarios registrarse e iniciar sesión utilizando email/contraseña y proveedores sociales (Google/Facebook). |
 | **RF02** | **CRUD de Alertas** | El usuario podrá crear, editar o eliminar sus propias alertas, incluyendo ubicación GPS automática, título y descripción. |
 | **RF03** | **Visualización de Mapa Interactivo** | El mapa debe mostrar todas las alertas activas con marcadores agrupados (clustering) y permitir filtrado por categoría (Seguridad, Infraestructura, Clima). |
-| **RF04** | **Clasificación por IA** | La **IA debe clasificar automáticamente** la alerta (basándose en el texto de la descripción) en una de las categorías principales y asignarle un nivel de riesgo inicial. |
-| **RF05** | **Notificaciones Geolocalizadas** | El sistema debe enviar notificaciones push en tiempo real solo a los usuarios dentro de un radio configurable de la alerta. |
-| **RF06** | **Mecanismo de Validación** | Los usuarios deben poder **votar** (validar o marcar como falsa) una alerta para determinar su fiabilidad. |
+| **RF04** | **Clasificación por IA** | La IA debe clasificar automáticamente la alerta (basándose en el texto de la descripción) en una de las categorías principales. |
+| **RF05** | **Generación de Resumen de Riesgo** | La IA debe **generar un texto corto** (Resumen de Riesgo) basado en el texto de la alerta y su clasificación, para mostrar el nivel de peligro al usuario. |
+| **RF06** | **Notificaciones Geolocalizadas** | El sistema debe enviar notificaciones push en tiempo real solo a los usuarios dentro de un radio configurable de la alerta. |
+| **RF07** | **Mecanismo de Validación** | Los usuarios deben poder **comentar** las alertas para añadir contexto. |
 
 ### No Funcionales (CÓMO se comporta el sistema)
 
