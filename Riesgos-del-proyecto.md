@@ -1,9 +1,9 @@
 # Riesgos del proyecto
 
-| Riesgo | Probabilidad | Impacto | Mitigación |
-|--------|---------------|----------|-------------|
-| Suplantación de identidad | Alta | Alta | Verificación de correo y geolocalización. |
-| Falta de participación comunitaria | Media | Media | Campañas de gamificación y recompensas por alertas verificadas. |
-| Fallos en localización GPS | Media | Alta | Simulación o fallback con coordenadas aproximadas. |
-| Costos de infraestructura | Alta | Media | Uso de servicios gratuitos o low-cost como Supabase y Expo. |
-| Falsas alertas o spam | Media | Alta | Sistema de reputación e IA de detección de patrones falsos. |
+| Riesgo | Descripción | Mitigación |
+|--------|--------------|-------------|
+| Falsas alertas | Usuarios que generen información incorrecta. | Moderación + sistema de reputación. |
+| Problemas de localización | GPS con errores o zonas sin señal. | Permitir corrección manual de ubicación. |
+| Carga del mapa lenta | API Mapbox en zonas de alta densidad. | Uso de markers agrupados (cluster). |
+| Dependencia de servicios externos | Supabase o Mapbox podrían fallar. | Modo offline o fallback local. |
+| Privacidad de datos | Ubicación sensible del usuario. | Encriptación y consentimiento previo. |
