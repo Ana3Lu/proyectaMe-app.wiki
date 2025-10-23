@@ -2,7 +2,7 @@
 
 Estas condiciones influencian el desarrollo del sistema y su diseño.
 
-1.  **Tiempo:** El prototipo (MVP) debe estar listo para presentación en **6 meses**.
+1.  **Tiempo:** El prototipo (MVP) debe estar listo para presentación en **1 mes**.
 2.  **Presupuesto:** Se usará exclusivamente la **capa gratuita (*Free Tier*)** de todos los servicios (*Supabase*, *Expo*, *Mapbox*, *APIs de IA*).
 3.  **Alcance Geográfico Inicial:** La fase piloto se limitará inicialmente a la simulación de alertas en **Bogotá y Sabana Centro**. No se garantiza cobertura y datos reales a nivel nacional.
 4.  **Funcionalidad IA (Alcance):** La IA se limitará a la **clasificación de texto (RF04)** y **análisis estadístico simple** de patrones históricos. No se incluirá una compleja IA de predicción de texto o imagen en el MVP.
