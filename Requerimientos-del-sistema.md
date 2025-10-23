@@ -20,5 +20,3 @@
 | **RNF03** | **Seguridad** | Todos los datos deben ser transferidos usando **HTTPS** y la autenticación debe estar asegurada con **JWT (JSON Web Tokens)** gestionados por Supabase. |
 | **RNF04** | **Escalabilidad** | El backend debe poder soportar un crecimiento de hasta **5,000 usuarios activos** diarios sin degradación del rendimiento de la API. |
 | **RNF05** | **Usabilidad** | El diseño de la interfaz (UI) debe ser **intuitivo y accesible**, permitiendo el uso con una sola mano en el 80% de las funciones principales. |
-
----
