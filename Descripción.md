@@ -7,7 +7,7 @@
 - Visualizar alertas en un mapa (Mapbox).
 - Autenticación segura con correo o redes sociales (Supabase Auth).
 - Perfil básico de usuario (nombre, zona, contacto opcional).
-- IA que genera un **Resumen de Riesgo** (texto corto y preventivo) a partir de la alerta y clasifica el incidente por tipo.
+- IA que clasifica la alerta y genera un "Resumen de Riesgo" (texto corto y preventivo) a partir de la alerta (ej: "Riesgo alto, proceda con precaución") para darle valor inmediato al usuario.
 - Notificaciones push locales para alertas cercanas.
 - Panel de comunidad por barrio (feed de alertas junto con comentarios).
 
