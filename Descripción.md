@@ -2,7 +2,7 @@
 
 **Alerta360** busca crear una red ciudadana confiable y colaborativa, permitiendo que los usuarios reporten incidentes urbanos en tiempo real y reciban notificaciones relevantes según su ubicación.
 
-### Funcionalidades principales (MVP)
+### 🌍 Funcionalidades principales (MVP)
 - Enviar y recibir alertas en tiempo real (robos, huecos, cortes de energía, inundaciones, etc.).
 - Visualizar alertas en un mapa (Mapbox).
 - Autenticación segura con correo o redes sociales (Supabase Auth).
@@ -11,7 +11,7 @@
 - Notificaciones push locales para alertas cercanas.
 - Panel de comunidad por barrio (feed de alertas junto con comentarios).
 
-### Tecnologías propuestas
+### ⚙️ Tecnologías propuestas
 | Componente | Herramienta / Servicio | Función |
 |-------------|------------------------|----------|
 | Frontend | **Expo (React Native)** | Interfaz móvil multiplataforma |
@@ -23,7 +23,7 @@
 
 ---
 
-### Arquitectura básica
+### 📊 Arquitectura básica
 ```plaintext
 [ Usuario / App (Expo) ]
           ↓
