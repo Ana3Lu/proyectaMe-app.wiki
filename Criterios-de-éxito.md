@@ -1,4 +1,4 @@
-## ✅ Criterios de Éxito - Alerta360
+## ✅ Criterios de Éxito de Alerta360
 
 Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetivo propuesto, manteniendo la viabilidad con un stack MVP (Expo/Supabase).
 
