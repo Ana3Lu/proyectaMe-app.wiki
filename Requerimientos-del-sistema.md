@@ -1,15 +1,16 @@
 # Requerimientos del sistema
 
 ## Funcionales
-- **RF01:** Permitir autenticación con email y contraseña.  
-- **RF02:** Enviar alertas con ubicación GPS y descripción.  
-- **RF03:** Mostrar mapa interactivo con alertas en tiempo real.  
-- **RF04:** Notificar a usuarios cercanos a una alerta.  
-- **RF05:** Clasificar alertas mediante IA según tipo y fiabilidad.
+- **RF01:** El sistema debe permitir a los usuarios registrarse e iniciar sesión (Supabase Auth).
+- **RF02:** El usuario podrá crear, editar o eliminar alertas con geolocalización.
+- **RF03:** El sistema debe enviar notificaciones push en tiempo real.
+- **RF04:** El mapa debe mostrar alertas activas y filtrarlas por tipo o zona.
+- **RF05:** La IA debe clasificar automáticamente las alertas por categoría.
+- **RF07:** Los usuarios pueden validar o comentar las alertas cercanas.
 
 ## No funcionales
-- **RNF01:** La app debe cargar en menos de 5 segundos.  
-- **RNF02:** Compatible con Android y iOS.  
-- **RNF03:** Los datos deben estar cifrados.  
-- **RNF04:** Alta disponibilidad.  
-- **RNF05:** Cumplimiento de política de privacidad colombiana (Ley 1581/2012).
+- **RNF01:** El tiempo máximo de carga del mapa debe ser **< 5 segundos**. 
+- **RNF02:** La app debe ser compatible con **iOS y Android**.
+- **RNF03:** El backend debe garantizar **disponibilidad mínima del 99%**
+- **RNF04:** Los datos deben estar protegidos y autenticados con **JWT**.
+- **RNF05:** La interfaz debe ser **intuitiva y accesible** en pantallas pequeñas.
