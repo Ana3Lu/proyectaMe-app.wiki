@@ -6,7 +6,7 @@ Todas las ideas integran elementos de **IA aplicada**, modelos de negocio sosten
 
 ---
 
-## 🌱 Ideas Exploradas
+## Ideas Exploradas
 
 | Nombre | Descripción | Integración con IA | Valor principal |
 |---------|-------------|--------------------|----------------|
@@ -19,12 +19,12 @@ Todas las ideas integran elementos de **IA aplicada**, modelos de negocio sosten
 
 ---
 
-## 🌐 Proyecto elegido: **Alerta360**
+## Proyecto elegido: **Alerta360**
 
 **Alerta360** es una red ciudadana en tiempo real que permite compartir alertas de seguridad, infraestructura y comunicación vecinal.  
 Integra IA para analizar patrones de riesgo, mejorar la precisión de las alertas y fortalecer la respuesta comunitaria.
 
-### 🎯 Objetivos principales
+### Objetivos principales
 - Mejorar la respuesta ante emergencias y riesgos locales.  
 - Fomentar comunidades conectadas y solidarias.  
 - Generar datos útiles para la toma de decisiones urbanas.
