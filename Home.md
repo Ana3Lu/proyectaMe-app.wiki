@@ -27,4 +27,4 @@ Todas incluyen elementos de **IA aplicada**, modelos de negocio sostenibles y un
 - Fomentar comunidades conectadas y solidarias.  
 - Generar datos útiles para la toma de decisiones urbanas.
 
-[Ir a Descripción del Proyecto →](Descripción-del-Proyecto)
+[Ir a Descripción del Proyecto →](Descripción)
