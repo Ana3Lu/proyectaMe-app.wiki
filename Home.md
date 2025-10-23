@@ -1,4 +1,4 @@
-# 💡Portafolio de Ideas de Aplicaciones
+# 🌐 Portafolio de Ideas de Aplicaciones
 
 Este repositorio reúne ideas de aplicaciones innovadoras pensadas para resolver **necesidades reales en contextos locales**, priorizando el impacto **social, ambiental y comunitario**.
 
@@ -6,7 +6,7 @@ Todas las ideas integran elementos de **IA aplicada**, modelos de negocio sosten
 
 ---
 
-## 🔎 Ideas Exploradas
+## 🧩 Ideas Exploradas
 
 | Nombre | Descripción | Integración con IA | Valor principal |
 |---------|-------------|--------------------|----------------|
