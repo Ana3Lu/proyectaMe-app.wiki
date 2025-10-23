@@ -30,5 +30,5 @@ La aplicación busca empoderar a las comunidades mediante información colaborat
 |:---|:---|:---|
 | **Reporte Rápido y Geolocalizado** | Expo, Expo-Location, Supabase | Disminución del tiempo de respuesta ante incidentes. |
 | **Mapa Interactivo (Tipo Waze)** | Mapbox API | Aumenta la conciencia situacional y fomenta la prevención. |
-| **Clasificación Inteligente y Resumen de Riesgo** | API de IA (HuggingFace/OpenAI) | Transforma la data cruda en información accionable y de alto valor. |
+| **IA Creativa: Resumen de Riesgo** | API de IA (HuggingFace/OpenAI) | Transforma la data cruda en recomendación inmediata (Valor diferencial). |
 | **Comunicación Vecinal** | Supabase Realtime | Fortalece el tejido social y la respuesta local. |
