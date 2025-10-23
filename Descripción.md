@@ -11,6 +11,15 @@
 - Notificaciones push locales para alertas cercanas.
 - Panel de comunidad por barrio (feed de alertas junto con comentarios).
 
+### 💰 Modelo de Sostenibilidad (Monetización)
+El modelo de negocio se basa en la estrategia **Freemium**, donde el uso básico de la red ciudadana es gratuito para maximizar la participación y la recolección de datos (el activo principal).
+| Estrategia de Ingreso | Descripción |
+|---------------|------------------------|
+| **Freemium Básico** | Gratuito para usuarios individuales (reporte, visualización, notificaciones). |
+| **Planes B2B (Proyección)** | **Suscripciones pagadas** dirigidas a conjuntos residenciales o empresas que requieran: 1. Paneles de gestión de alertas internas y privadas. 2. Acceso a analítica de riesgos geolocalizada para su zona de interés. |
+| **Patrocinios Selectos** | Integración de patrocinios no intrusivos (banners geolocalizados o menciones de "Zona Protegida") de servicios relevantes (seguridad, seguros, etc.). |
+
+
 ### ⚙️ Tecnologías propuestas
 | Componente | Herramienta / Servicio | Función |
 |-------------|------------------------|----------|
