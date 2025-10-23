@@ -19,12 +19,16 @@ Todas las ideas integran elementos de **IA aplicada**, modelos de negocio sosten
 
 ---
 
-## Proyecto elegido: **Alerta360**
+## Proyecto elegido: 🚨 **Alerta360:** Red Ciudadana Colaborativa
 
-**Alerta360** es una red ciudadana en tiempo real que permite compartir alertas de seguridad, infraestructura y comunicación vecinal.  
-Integra IA para analizar patrones de riesgo, mejorar la precisión de las alertas y fortalecer la respuesta comunitaria.
+**Alerta360** es una red ciudadana en tiempo real que permite compartir alertas de seguridad, infraestructura y comunicación vecinal. Integra **Inteligencia Artificial** para analizar patrones de riesgo, mejorar la precisión de las alertas y fortalecer la respuesta comunitaria.
 
-### Objetivos principales
-- Mejorar la respuesta ante emergencias y riesgos locales.  
-- Fomentar comunidades conectadas y solidarias.  
-- Generar datos útiles para la toma de decisiones urbanas.
+### 🎯 Propuesta de Valor
+La aplicación busca empoderar a las comunidades mediante **información colaborativa geolocalizada**, **IA predictiva** y **comunicación entre vecinos**.
+
+| Funcionalidad Clave | Herramienta | Impacto en la Comunidad |
+|:---|:---|:---|
+| **Reporte Rápido y Geolocalizado** | Expo, Expo-Location, Supabase | Disminución del tiempo de respuesta ante incidentes. |
+| **Mapa Interactivo (Tipo Waze)** | Mapbox API | Aumenta la conciencia situacional y fomenta la prevención. |
+| **Clasificación Inteligente de Alertas** | API de IA (HuggingFace/OpenAI) | Garantiza la fiabilidad de la información mostrada. |
+| **Comunicación Vecinal** | Supabase Realtime | Fortalece el tejido social y la respuesta local. |
