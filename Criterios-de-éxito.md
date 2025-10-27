@@ -1,11 +1,11 @@
-## ✅ Criterios de Éxito de Alerta360
+## ✅ Criterios de Éxito
 
 Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetivo propuesto, manteniendo la viabilidad con un stack MVP (Expo/Supabase).
 
 | Objetivo | Criterio de Éxito | Comportamiento Deseado |
 |:---|:---|:---|
-| **Latencia de Alerta** | Una alerta debe enviarse y reflejarse en el mapa en menos de **5 segundos** el 90% del tiempo. | Uso de las capacidades **Realtime** de Supabase para una propagación rápida de la información. |
-| **IA Creativa y Funcional** | La IA debe clasificar correctamente el **85%** de las alertas en las categorías predefinidas (Seguridad, Infraestructura, Clima) y generar un Resumen de Riesgo coherente con la clasificación. | Usar el output de clasificación para generar una frase de recomendación concisa y accionable. |
-| **Fiabilidad del Reporte** | El 75% de las alertas reportadas deben ser validadas por la IA o por al menos 2 usuarios cercanos. | Fomenta la participación comunitaria y reduce las alertas falsas. |
-| **Usabilidad (MVP)** | Los usuarios deben poder completar el flujo de "Reportar una Alerta" en menos de **4 pasos** desde el inicio. | Interfaz de usuario intuitiva y de mínima fricción. |
-| **Disponibilidad** | La aplicación debe tener un *uptime* (tiempo de actividad) del **99%** en los servicios críticos (Auth y API). | Monitoreo básico de Supabase. |
+| **Registro de Reflexión** | El usuario debe poder registrar su reflexión en menos de 2 minutos. | Mantiene una experiencia ligera y no invasiva. |
+| **Interacción con IA** | El 80% de las conversaciones deben recibir respuestas empáticas y coherentes (NLP evaluado). | La IA debe reforzar la autoconciencia sin ofrecer consejos clínicos. |
+| **Retención** | Al menos el 50% de los usuarios deben usar la app más de 3 veces por semana. | Validación de hábito positivo. |
+| **Contenido Educativo** | El 70% de los usuarios debe interactuar con los micro-retos o lecturas breves. | Mide el valor percibido del contenido. |
+| **Privacidad** | 100% de los datos deben estar anonimizados y encriptados. | Refuerza confianza y cumplimiento ético. |
