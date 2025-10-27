@@ -2,23 +2,25 @@
 
 ## ReflexIA: Bienestar y Reflexión Asistida por IA
 
-**ReflexIA** busca crear un espacio seguro y cotidiano donde los usuarios puedan reflexionar sobre su día, liberar estrés y aprender herramientas para conocerse mejor.
-A través de ejercicios breves, recordatorios, y acompañamiento basado en IA (NLP), la app ayuda a estructurar pensamientos y fomentar hábitos saludables.
+**ReflexIA** busca crear un espacio emocionalmente seguro y sensorial donde los usuarios puedan reflexionar sobre su día, liberar estrés y descubrir recursos (música, micro-retos y comunidad) para fortalecer su bienestar.
+
 
 ### 🌿 Funcionalidades principales (MVP)
-- Registro de emociones y reflexiones breves (diario rápido).
-- Micro-retos diarios (ej. “pausa de respiración”, “reformula un pensamiento negativo”).
-- Conversaciones guiadas con IA (solo acompañamiento reflexivo, no terapéutico).
-- Estadísticas de progreso emocional (gráficos de estados y frecuencia).
+- Registro de emociones y reflexiones breves (diario rápido y anónimo).
+- IA empática (NLP) que reformula pensamientos en positivo.
+- Playlists sugeridas (Spotify API) según la emoción detectada.
+- Estadísticas de progreso emocional (gráficos de estados y badges).
+- Mini comunidad reflexiva donde se puede comentar o reaccionar con emojis de apoyo.
 - Contenido educativo sobre gestión del estrés y hábitos mentales.
-- Notificaciones suaves y personalizables para mantener la rutina.
+- Micro-retos diarios y notificaciones suaves.
+- Avatares y alias anónimos personalizables.
 
 
 ### 💰 Modelo de Sostenibilidad (Monetización)
 
 | Estrategia de Ingreso | Descripción |
 |---------------|------------------------|
-| **Freemium Educativo** | Acceso gratuito al diario emocional, retos y acompañamiento básico. |
-| **Suscripción Premium (B2C)** | **Acceso a IA avanzada, contenido guiado especializado (p. ej. estrés laboral, concentración, autocuidado) y reportes de progreso personalizados. |
-| **B2B (Empresas o universidades)** | Licencias para programas de bienestar laboral o académico con reportes agregados y métricas de bienestar emocional (sin datos personales). |
+| **Freemium** | Diario emocional, micro-retos, comunidad anónima, IA básica y playlists emocionales. |
+| **Premium (B2C)** | **Acceso a IA avanzada, análisis emocional con reportes personalizados, micro-retos temáticos, y playlists curadas por emoción o momento del día. |
+| **Corporativo (B2B)** | Licencias para universidades y empresas que buscan medir bienestar emocional (datos agregados y anónimos) |
 | **Marketplace Ético (Futuro)** | Alianzas con coaches, psicólogos o instructores de mindfulness certificados que puedan ofrecer talleres o sesiones dentro de la app. |
