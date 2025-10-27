@@ -4,8 +4,8 @@ Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetiv
 
 | Objetivo | Criterio de Éxito | Comportamiento Deseado |
 |:---|:---|:---|
-| **Registro de Reflexión** | El usuario debe poder registrar su reflexión en menos de 2 minutos. | Mantiene una experiencia ligera y no invasiva. |
-| **Interacción con IA** | El 80% de las conversaciones deben recibir respuestas empáticas y coherentes (NLP evaluado). | La IA debe reforzar la autoconciencia sin ofrecer consejos clínicos. |
-| **Retención** | Al menos el 50% de los usuarios deben usar la app más de 3 veces por semana. | Validación de hábito positivo. |
-| **Contenido Educativo** | El 70% de los usuarios debe interactuar con los micro-retos o lecturas breves. | Mide el valor percibido del contenido. |
-| **Privacidad** | 100% de los datos deben estar anonimizados y encriptados. | Refuerza confianza y cumplimiento ético. |
+| **Registro emocional** | El usuario puede registrar una reflexión en menos de 2 minutos. | Mantiene una experiencia ligera y no invasiva. |
+| **IA empática** | El 80% de las conversaciones deben recibir respuestas empáticas, coherentes y positivas (NLP evaluado). | La IA debe reforzar la autoconciencia sin ofrecer consejos clínicos. |
+| **Retención** | Al menos tener 50% de usuarios activos semanales. | Validación de hábito positivo. |
+| **Música sugerida** | El 70% de los usuarios debe interactuar con los micro-retos o playlist. | Mide el valor percibido del contenido y refuerzo sensorial del bienestar. |
+| **Privacidad** | El 100% de los datos se deben almacenar anonimizados, encriptados y separados de los textos reflexivos. | Refuerza confianza y cumplimiento ético. |
