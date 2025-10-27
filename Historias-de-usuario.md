@@ -2,9 +2,10 @@
 
 Las historias de usuario guían el desarrollo, asegurando que las funcionalidades se centren en las necesidades esenciales del usuario.
 
-| Rol | Necesidad (QUÉ) | Razón (POR QUÉ) |
-|:---|:---|:---|
-| **Ciudadano** | quiero **enviar una alerta rápida** con geolocalización automática, | para informar a mi comunidad sobre un incidente de inmediato. |
-| **Usuario** | quiero **visualizar las alertas en un mapa** filtradas por tipo, | para saber qué zonas evitar y qué precauciones tomar. |
-| **Usuario** | quiero **recibir notificaciones push** solo de incidentes dentro de mi área de interés definida, | para no saturarme de información irrelevante y mantener mi enfoque local. |
-| **Usuario** | quiero **autenticarme con un solo toque** usando Google o redes sociales, | para acceder al servicio de forma rápida y segura. |
+| ID | Como usuario... | Quiero... | Para... |
+|:--|:---|:---|:---|
+| HU01 | **Anónimo** | registrar mis pensamientos sin que nadie sepa quién soy | sentirme seguro y libre al expresarme |
+| HU02 | **Reflexivo** | tener chats que me orienten positivamente a la reflexión y recibir música según mi estado emocional | mejorar mi ánimo o relajarme |
+| HU03 | **curioso** | ver cómo cambian mis emociones en el tiempo | conocer mis patrones y progresar |
+| HU04 | **empático** | reaccionar o dejar un comentario breve en reflexiones de otros | conectar sin revelar mi identidad |
+| HU05 | **premium** | recibir micro-retos personalizados según mi estado emocional | practicar hábitos saludables con guía IA |
