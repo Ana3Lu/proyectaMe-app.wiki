@@ -4,8 +4,8 @@ Las historias de usuario guían el desarrollo, asegurando que las funcionalidade
 
 | ID | Como usuario... | Quiero... | Para... |
 |:--|:---|:---|:---|
-| HU01 | **Anónimo** | registrar mis pensamientos sin que nadie sepa quién soy | sentirme seguro y libre al expresarme |
-| HU02 | **Reflexivo** | tener chats que me orienten positivamente a la reflexión y recibir música según mi estado emocional | mejorar mi ánimo o relajarme |
-| HU03 | **curioso** | ver cómo cambian mis emociones en el tiempo | conocer mis patrones y progresar |
-| HU04 | **empático** | reaccionar o dejar un comentario breve en reflexiones de otros | conectar sin revelar mi identidad |
-| HU05 | **premium** | recibir micro-retos personalizados según mi estado emocional | practicar hábitos saludables con guía IA |
+| HU01 | **Anónimo** | registrar mis pensamientos sin mostrar mi identidad | sentirme seguro y libre al expresarme |
+| HU02 | **Reflexivo** | tener chats con la IA que me orienten positivamente a la reflexión y recibir música o frases según mi estado emocional | mejorar mi ánimo o relajarme |
+| HU03 | **constante** | ver mis avances en gráficos o badges | conocer mis patrones y progresar |
+| HU04 | **empático** | reaccionar o dejar un comentario breve en reflexiones de otros | conectar sin exposición |
+| HU05 | **premium** | acceder a micro-retos y reportes personalizados | practicar hábitos saludables con guía IA para profundizar en mi bienestar |
