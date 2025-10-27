@@ -1,6 +1,6 @@
 ## ✅ Criterios de Éxito
 
-Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetivo propuesto, manteniendo la viabilidad con un stack MVP (Expo/Supabase).
+Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetivo propuesto.
 
 | Objetivo | Criterio de Éxito | Comportamiento Deseado |
 |:---|:---|:---|
