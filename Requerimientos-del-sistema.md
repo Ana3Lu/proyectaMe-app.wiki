@@ -1,22 +1,25 @@
 ## 📝 Requerimientos del Sistema
 
-### Funcionales (QUÉ hace el sistema)
+### Funcionales
 
 | ID | Requerimiento | Descripción |
 |:---|:---|:---|
-| **RF01** | **Autenticación Multi-método** | El sistema debe permitir a los usuarios registrarse e iniciar sesión utilizando email/contraseña y proveedores sociales (Google/Facebook). |
-| **RF02** | **CRUD de Alertas** | El usuario podrá crear, editar o eliminar sus propias alertas, incluyendo ubicación GPS automática, título y descripción. |
-| **RF03** | **Visualización de Mapa Interactivo** | El mapa debe mostrar todas las alertas activas con marcadores agrupados (clustering) y permitir filtrado por categoría (Seguridad, Infraestructura, Clima). |
-| **RF04** | **Clasificación y Resumen Inteligente** | La IA debe **clasificar** la alerta y, en base a su nivel de riesgo, **generar un texto corto y amigable** (ej. "Riesgo alto por robo, evite la zona"). |
-| **RF05** | **Notificaciones Geolocalizadas** | El sistema debe enviar notificaciones push en tiempo real solo a los usuarios dentro de un radio configurable de la alerta. |
-| **RF06** | **Mecanismo de Validación** | Los usuarios deben poder **votar** (validar o marcar como falsa) una alerta para determinar su fiabilidad. |
+| **RF01** | **Autenticación** | Inicio de sesión con Google o correo. |
+| **RF02** | **Alias Anónimo** | Generar alias aleatorios o personalizados. |
+| **RF03** | **Avatar Abstracto** | Selección de gradientes o formas de color. |
+| **RF04** | **Registro de Reflexión** | Envío de texto emocional. |
+| **RF05** | **Análisis IA** | Reformulación empática y positiva. |
+| **RF06** | **Música sugerida** | Playlist según emoción (Spotify API). |
+| **RF07** | **Comunidad** | Reacciones y comentarios empáticos. |
+| **RF08** | **Progreso** | Visualización de evolución emocional. |
 
-### No Funcionales (CÓMO se comporta el sistema)
+
+### No Funcionales
 
 | ID | Requerimiento | Descripción |
 |:---|:---|:---|
-| **RNF01** | **Rendimiento (Mapa)** | El tiempo máximo de carga y renderizado del mapa debe ser **inferior a 5 segundos** en redes 4G. |
-| **RNF02** | **Compatibilidad** | La app debe ser compatible con las dos últimas versiones principales de **iOS y Android**. |
-| **RNF03** | **Seguridad** | Todos los datos deben ser transferidos usando **HTTPS** y la autenticación debe estar asegurada con **JWT (JSON Web Tokens)** gestionados por Supabase. |
-| **RNF04** | **Escalabilidad** | El backend debe poder soportar un crecimiento de hasta **5,000 usuarios activos** diarios sin degradación del rendimiento de la API. |
-| **RNF05** | **Usabilidad** | El diseño de la interfaz (UI) debe ser **intuitivo y accesible**, permitiendo el uso con una sola mano en el 80% de las funciones principales. |
+| **RNF01** | **Privacidad** | Datos anonimizados y encriptados. |
+| **RNF02** | **Rendimiento** | Respuesta IA debe ser menor a 5 seg. |
+| **RNF03** | **Usabilidad** | Interfaz calmada y accesible. |
+| **RNF04** | **Escalabilidad** | Soportar un crecimiento de hasta 10.000 usuarios activos. |
+| **RNF05** | **Confiabilidad** | Modo offline con sincronización. |
