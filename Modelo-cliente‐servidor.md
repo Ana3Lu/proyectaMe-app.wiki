@@ -13,5 +13,5 @@ La siguiente figura ilustra las interacciones de los componentes principales de 
 | **Frontend** | Expo (React Native) | Interfaz móvil multiplataforma y con recordatorios (Expo Notifications). | **→ HTTP/REST** (Servidor) |
 | **Backend** | Supabase | **API Gateway** y *middleware*. Gestión de Auth, CRUD, cálculo de progreso y métricas (Supabase Edge Functions) y orquestación de servicios externos. | **← HTTP/REST** (Cliente) / **→ SQL/REST** (DB) / **→ HTTP/REST** (APIs Externas) |
 | **Base de Datos** | PostgreSQL | Almacenamiento cifrado de reflexiones. | **← SQL/REST** (Servidor) |
-| **IA (NLP)** | OpenAI / HuggingFace | Procesamiento emocional del texto. | **← HTTP/REST** (Servidor) |
+| **IA (NLP)** | Gemini / Ollama / HuggingFace | Procesamiento emocional del texto. | **← HTTP/REST** (Servidor) |
 | **API externa** | Spotify API | Recomendaciones musicales automáticas. | **← HTTP/REST** (Servidor) |
