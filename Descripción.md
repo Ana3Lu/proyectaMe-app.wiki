@@ -1,26 +1,26 @@
 # Descripción General del Proyecto
 
-## ReflexIA: Bienestar y Reflexión Asistida por IA
+## 🧭 SkillQuest: Vive, Aprende y Conecta con tu Futuro
 
-**ReflexIA** busca crear un espacio emocionalmente seguro, sensorial y educativo, donde las personas puedan reflexionar sobre su día, liberar estrés, descubrir recursos (música, micro-retos y comunidad) y conocer sus propios patrones emocionales para fortalecer su bienestar.
+**SkillQuest** busca crear un ecosistema educativo y vocacional donde cada persona pueda explorar su potencial, desarrollar sus habilidades y conectar con oportunidades reales.
+Guiado por Robby, un asistente de IA empática y adaptativa, el usuario aprende a descubrir quién es y hacia dónde quiere proyectarse.
   
 
-### 🌿 Funcionalidades del MVP
-- Registro de emociones y reflexiones breves (diario rápido y anónimo).
-- IA empática (NLP) que analiza texto y reformula en positivo.
-- Playlists sugeridas según la emoción detectada (Spotify API).
-- Micro-retos educativos y de bienestar.
-- Visualización del progreso emocional (gráficos de estados y badges).
-- Mini comunidad reflexiva donde se puede comentar o reaccionar con emojis de apoyo.
-- Micro-retos diarios y notificaciones suaves.
-- Avatares abstractos y alias personalizables.
+### 🌟 Funcionalidades principales
+- Exploración de Perfil Personal a través de test guiado e interacción conversacional con Robby.
+- Gráfico dinámico de Habilidades que tiene en cuenta intereses, fortalezas y áreas a explorar.
+- Misiones de Aprendizaje mediante micro-retos gamificados que fortalecen habilidades blandas y vocacionales.
+- Recomendación de cursos, talleres o lecturas adaptadas.
+- Mini comunidad vista como un espacio seguro para compartir diferentes contenidos (logros, reflexiones y aprendizajes).
+- Incorporación de sistema de logros y badges por medio de medallas por progreso, constancia y autodescubrimiento.
+- Retroalimentación continua al analizarse patrones y sugerirse nuevas metas según evolución del usuario.
 
 
 ### 💰 Modelo de Negocio y Monetización
 
 | Estrategia de Ingreso | Descripción | Valor |
 |---------------|------------------------|---------|
-| **Freemium** | Diario emocional, comunidad anónima, IA básica y música automática. | Alcance masivo y hábito. |
-| **Premium (B2C)** | **Acceso a IA avanzada, análisis emocional con reportes personalizados, micro-retos temáticos, y playlists curadas por emoción o momento del día. | Valor tangible y personalizado. |
-| **Corporativo (B2B)** | Licencias para instituciones o empresas que buscan medir bienestar emocional (datos agregados y anónimos) | Escalabilidad ética. |
-| **Marketplace Ético (Futuro)** | Espacio para talleres y sesiones guiadas por expertos certificados. | Comunidad y sostenibilidad. |
+| **Freemium** | Acceso a exploración básica, Robby inicial, misiones introductorias y comunidad libre. | Genera hábito y participación. |
+| **Premium (B2C)** | IA avanzada (Robby Pro), análisis de perfil completo, retos personalizados, orientación académica o laboral y certificados de progreso. | Valor individual, aprendizaje profundo. |
+| **Institucional (B2B)** | Licencias educativas para colegios, universidades o empresas que deseen usar SkillQuest como herramienta de orientación y desarrollo humano. | Escalabilidad ética y formativa. |
+| **Marketplace de aprendizaje (Futuro)** | Espacio para talleres, cursos o mentorías guiadas por expertos. | Ecosistema de aprendizaje colaborativo. |
