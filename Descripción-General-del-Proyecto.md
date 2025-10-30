@@ -1,6 +1,6 @@
 # 🧭 Descripción General del Proyecto 
 
-**ProyectaMe** es un ecosistema digital de orientación vocacional basado en experiencias inmersivas. Su propósito es que los usuarios vivan el trabajo, no solo lo imaginen.
+**ProyectaMe** es un ecosistema digital de orientación vocacional basado en experiencias inmersivas. Su propósito es que los usuarios **vivan el trabajo, no solo lo imaginen**.
   
 
 ### 🌟 Funcionalidades principales
@@ -11,15 +11,15 @@ Simulaciones Vocacionales | Escenarios interactivos breves (5–7 min) donde el 
 Mapa de Ámbitos Vocacionales | Visualización dinámica del progreso por áreas o sectores.
 Perfil de Afinidades | Resumen gráfico y textual de fortalezas y áreas afines.
 Recomendaciones Formativas | Cursos, lecturas o talleres sugeridos mediante la API de Google Books.
-Comunidad Educativa | Espacio seguro para compartir reflexiones y retos semanales.
+Comunidad Educativa | Espacio seguro para compartir reflexiones, retos semanales y logros.
 Sistema de Logros | Insignias por constancia, exploración o participación.
 Modo Reflexión | Conversaciones breves con Robby (hasta 5 interacciones diarias en modo Free).
 
 ---
 ### 🎮 Enfoque Central: Simulaciones Vocacionales
 
-Cada Simulación es una experiencia inmersiva de 5 a 7 minutos donde el usuario asume un rol profesional y enfrenta decisiones o dilemas propios de ese campo.
-A partir de sus respuestas, Robby evalúa patrones de afinidad vocacional y genera retroalimentación personalizada.
+Cada **Simulación** es una experiencia inmersiva de 5 a 7 minutos donde el usuario asume un rol profesional y enfrenta decisiones o dilemas propios de ese campo.
+A partir de sus respuestas, **Robby evalúa patrones de afinidad vocacional** y genera retroalimentación personalizada.
 
 Ámbito | Descripción | Ejemplo de Simulación
 -- | -- | --
@@ -30,19 +30,19 @@ Educación y Comunicación | Escucha, liderazgo, enseñanza. | Maneja una clase 
 Ambiente y Sostenibilidad | Responsabilidad ecológica. | Propón soluciones sostenibles para una comunidad rural.
 Gestión y Liderazgo | Estrategia, trabajo colaborativo. | Coordina un proyecto con recursos limitados.
 
-Cada simulación fortalece entre 2 y 3 ámbitos y se refleja en el Mapa Vocacional, que evoluciona a medida que el usuario explora nuevas áreas.
+Cada simulación fortalece entre **2 y 3 ámbitos**, reflejándose en el **Mapa Vocacional**, que evoluciona a medida que el usuario explora nuevas áreas.
 
 ---
 ### 🤖 Robby – IA de Acompañamiento Vocacional
 
-Robby es el mentor virtual y analista del sistema. Su objetivo no es diagnosticar, sino acompañar, motivar y ayudar al usuario a comprender sus propias decisiones.
+**Robby** es el mentor virtual y analista del sistema. Su objetivo no es diagnosticar, sino **acompañar, motivar y ayudar al usuario a comprender sus propias decisiones.**
 
-1. **En las simulaciones:**
+1. **Durante las simulaciones:**
    - Presenta el contexto narrativo.
    - Evalúa las decisiones del usuario.
    - Devuelve un resumen de afinidades y fortalezas.
 2. **En el perfil global:**
-   - Sintetiza las áreas con mayor afinidad.
+   - Sintetiza las áreas más afines.
    - Sugiere próximos retos o profesiones a explorar.
 3. **En modo orientación:**
    - Conversaciones breves y empáticas (3–5 mensajes diarios Free).
@@ -51,16 +51,19 @@ Robby es el mentor virtual y analista del sistema. Su objetivo no es diagnostica
 ---
 ### 💬 Comunidad Viva y Sostenible
 
-La comunidad es el eje del aprendizaje social de ProyectaMe. Permite compartir experiencias vocacionales sin juicios, solo con empatía y curiosidad.
+La **comunidad** es el eje del aprendizaje social de ProyectaMe. Permite compartir experiencias vocacionales sin juicios, con empatía y curiosidad.
 
-**Funciones clave:**
-- Publicar reflexiones tras simulaciones (“Lo que aprendí siendo chef por un día…”).
-- Comentar y reaccionar de forma positiva o empática.
-- Participar en retos vocacionales semanales (“Semana de la Innovación: resuelve un problema cotidiano con creatividad”).
-- Recibir contenidos automáticos mediante la API de Google Books:
-  - Biografías inspiradoras.
-  - Lecturas breves.
-  - Historias de profesionales reales.
+- **Funciones clave:**
+  - Publicar reflexiones tras simulaciones (“Lo que aprendí siendo chef por un día…”).
+  - Comentar y reaccionar de forma positiva o empática.
+  - Participar en **retos vocacionales semanales** (“Semana de la Innovación: resuelve un problema cotidiano con creatividad”).
+  - Recibir contenidos automáticos mediante la API de Google Books:
+    - Biografías inspiradoras.
+    - Lecturas breves.
+    - Historias de profesionales reales.
+- **Acceso por plan:**
+  - **Free:** Leer, reaccionar y comentar.
+  - **Premium:** Publicar, participar en retos y recibir feedback extendido de Robby.
 
 ---
 ### 🌐 Integración con API Externa 
