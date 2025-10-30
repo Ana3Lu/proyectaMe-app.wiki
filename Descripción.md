@@ -1,4 +1,4 @@
-# Descripción General del Proyecto 🧭 
+# 🧭 Descripción General del Proyecto 
 
 **ProyectaMe** es un ecosistema digital de orientación vocacional basado en experiencias inmersivas. Su propósito es que los usuarios vivan el trabajo, no solo lo imaginen.
   
@@ -36,14 +36,14 @@ Cada simulación fortalece entre 2–3 ámbitos y se refleja en el mapa visual d
 
 Robby es el mentor virtual y analista vocacional del sistema. No busca reemplazar la reflexión humana, sino potenciarla con empatía y propósito.
 
-1. En las simulaciones:
+1. **En las simulaciones:**
    - Presenta el contexto y las decisiones posibles.
    - Evalúa las decisiones del usuario y genera retroalimentación narrativa.
    - Devuelve un resumen de afinidades y fortalezas.
-2. En el perfil global:
+2. **En el perfil global:**
    - Sintetiza las áreas con mayor afinidad.
    - Sugiere próximos retos o profesiones para explorar.
-3. En modo orientación/reflexión:
+3. **En modo orientación/reflexión:**
    - Mantiene conversaciones breves (3–5 mensajes diarios en versión Free).
    - Ayuda al usuario a identificar metas o resolver dudas sobre sus intereses.
 
