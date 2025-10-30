@@ -70,11 +70,12 @@ API | Uso | Beneficio
 Google Books API | Recomendaciones formativas según intereses del usuario. | Enriquecimiento educativo y cultural.
 Gemini / Ollama (IA) | Procesamiento de texto y análisis de decisiones. | Personalización y acompañamiento inteligente.
 
+
 ### 💰 Modelo de Negocio y Monetización
 
 Estrategia | Descripción | Valor
 -- | -- | --
-Freemium | Simulaciones básicas y Robby limitado. | Democratiza el acceso inicial.
-Premium (B2C) | IA avanzada, perfil detallado y simulaciones exclusivas. | Aprendizaje profundo y personalizado.
-Institucional (B2B) | Licencias educativas con dashboards vocacionales. | Escalabilidad ética y educativa.
-Marketplace (Futuro) | Mentorías y talleres por ámbito vocacional. | Ecosistema sostenible y colaborativo.
+Freemium | Acceso gratuito a simulaciones básicas, Robby con respuestas limitadas y participación en la comunidad (solo leer, reaccionar y comentar). | Democratiza la orientación vocacional y fomenta la exploración inicial.
+Premium (B2C) | Acceso a simulaciones exclusivas, Robby sin límites, perfil vocacional detallado y publicación activa en la comunidad (reflexiones, retos y logros). | Promueve el autoconocimiento profundo y la expresión activa en comunidad.
+Institucional (B2B) | Licencias educativas con paneles de análisis vocacional, control de grupos y métricas de avance. | Escalabilidad educativa y análisis grupal ético.
+Marketplace (Futuro) | Mentorías y talleres personalizados por ámbito vocacional, dentro del ecosistema de ProyectaMe. | Crea sostenibilidad y conexión con el mundo real.
