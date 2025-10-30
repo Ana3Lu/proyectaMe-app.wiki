@@ -15,7 +15,7 @@ Comunidad Educativa | Espacio seguro para compartir reflexiones y retos semanale
 Sistema de Logros | Insignias por constancia, exploración o participación.
 Modo Reflexión | Conversaciones breves con Robby (hasta 5 interacciones diarias en modo Free).
 
-
+---
 ### 🎮 Enfoque Central: Simulaciones Vocacionales
 
 Cada Simulación es una experiencia inmersiva de 5 a 7 minutos donde el usuario asume un rol profesional y enfrenta decisiones o dilemas propios de ese campo.
@@ -32,7 +32,7 @@ Gestión y Liderazgo | Estrategia, trabajo colaborativo. | Coordina un proyecto 
 
 Cada simulación fortalece entre 2 y 3 ámbitos y se refleja en el Mapa Vocacional, que evoluciona a medida que el usuario explora nuevas áreas.
 
-
+---
 ### 🤖 Robby – IA de Acompañamiento Vocacional
 
 Robby es el mentor virtual y analista del sistema. Su objetivo no es diagnosticar, sino acompañar, motivar y ayudar al usuario a comprender sus propias decisiones.
@@ -48,7 +48,7 @@ Robby es el mentor virtual y analista del sistema. Su objetivo no es diagnostica
    - Conversaciones breves y empáticas (3–5 mensajes diarios Free).
    - Promueve reflexión, claridad y propósito.
 
-
+---
 ### 💬 Comunidad Viva y Sostenible
 
 La comunidad es el eje del aprendizaje social de ProyectaMe. Permite compartir experiencias vocacionales sin juicios, solo con empatía y curiosidad.
@@ -62,7 +62,7 @@ La comunidad es el eje del aprendizaje social de ProyectaMe. Permite compartir e
   - Lecturas breves.
   - Historias de profesionales reales.
 
-
+---
 ### 🌐 Integración con API Externa 
 
 API | Uso | Beneficio
@@ -70,7 +70,7 @@ API | Uso | Beneficio
 Google Books API | Recomendaciones formativas según intereses del usuario. | Enriquecimiento educativo y cultural.
 Gemini / Ollama (IA) | Procesamiento de texto y análisis de decisiones. | Personalización y acompañamiento inteligente.
 
-
+---
 ### 💰 Modelo de Negocio y Monetización
 
 Estrategia | Descripción | Valor
