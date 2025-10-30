@@ -18,7 +18,9 @@ Modo reflexión | Conversaciones breves con Robby.
 
 #### 🎮 Enfoque Central: Simulaciones Vocacionales
 
-Cada Simulación es una experiencia inmersiva (5–7 minutos) donde el usuario asume un rol profesional y debe tomar decisiones en situaciones cotidianas de esa área. A partir de estas, se revelan patrones y afinidades hacia distintos ámbitos vocacionales, permitiendo que Robby genere un perfil de afinidad:
+Cada Simulación es una experiencia inmersiva (5–7 minutos) donde el usuario asume un rol profesional y debe tomar decisiones en situaciones cotidianas de esa área. 
+
+A partir de estas, se revelan patrones y afinidades hacia distintos ámbitos vocacionales, permitiendo que Robby genere un perfil de afinidad:
 
 | Ámbito                         | Descripción                            | Ejemplo de Simulación                                   |
 | ------------------------------ | -------------------------------------- | ------------------------------------------------------- |
