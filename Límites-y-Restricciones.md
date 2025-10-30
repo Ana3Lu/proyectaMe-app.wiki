@@ -6,5 +6,5 @@ Estas condiciones influencian el desarrollo del sistema y su diseño.
 - Solo tres simulaciones iniciales (Salud, Creatividad y Tecnología).
 - Las interacciones con IA estarán limitadas en la versión gratuita.
 - La app no realiza diagnósticos psicológicos ni sustituye orientación profesional formal.
-- Se garantiza anonimización opcional y control de privacidad.
+- Los datos personales se manejarán de forma segura y cifrada.
 - Se prioriza rendimiento y estabilidad sobre volumen de funcionalidades.
