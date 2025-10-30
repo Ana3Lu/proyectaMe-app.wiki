@@ -14,18 +14,18 @@ La siguiente figura ilustra las interacciones de los componentes principales de 
 
 Componente | Servicio | Función | Comunicación
 -- | -- | -- | --
-Frontend | Expo (React Native) | Interfaz móvil y simulaciones | → HTTP/REST
-Backend | Supabase | Auth, progreso, comunidad | ↔ REST / SQL
-Base de Datos | PostgreSQL | Almacenamiento cifrado | ← SQL
-IA (Robby) | Gemini / Ollama / HuggingFace | Procesamiento de texto y análisis | ← HTTP/REST
-API externa | Google Books | Recursos y lecturas sugeridas | ← HTTP/REST
+Frontend | Expo (React Native) | Interfaz móvil y simulaciones. | → HTTP/REST
+Backend | Supabase | Autenticación, progreso y comunidad. | ↔ REST / SQL
+Base de Datos | PostgreSQL | Almacenamiento cifrado y seguro. | ← SQL
+IA (Robby) | Gemini / Ollama | Procesamiento de texto y afinidades. | ← HTTP/REST
+API Externa | Google Books | Recomendaciones y lecturas. | ← HTTP/REST
 
 
-#### ⚙️ Flujo Técnico del MVP
-1. Registro e inicio de sesión (Google Auth vía Supabase).
-2. Selección de simulación inicial.
-3. Envío de decisiones del usuario a Robby (API IA).
+#### Flujo técnico del MVP:
+1. Registro e inicio de sesión.
+2. Selección de simulación.
+3. Envío de decisiones a Robby (IA).
 4. Robby devuelve análisis JSON con afinidades.
-5. Supabase almacena progreso y afinidades.
-6. Se actualiza mapa vocacional y se generan sugerencias (libros, retos, comunidad).
-7. El usuario puede compartir logros o reflexiones.
+5. Supabase almacena progreso.
+6. El mapa vocacional se actualiza y muestra recomendaciones.
+7. El usuario puede compartir reflexiones o logros.
