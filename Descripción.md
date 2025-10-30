@@ -63,7 +63,7 @@ La comunidad es el eje del aprendizaje social de ProyectaMe. Permite compartir e
   - Historias de profesionales reales.
 
 
-#### 🌐 Integración con API Externa 
+### 🌐 Integración con API Externa 
 
 API | Uso | Beneficio
 -- | -- | --
