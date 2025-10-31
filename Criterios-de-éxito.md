@@ -4,9 +4,9 @@ Estos estándares definen cuándo una parte del proyecto ha alcanzado un objetiv
 
 Objetivo | Criterio de Éxito | Indicador
 -- | -- | --
-Exploración vocacional | El usuario completa su perfil inicial en menos de 5 minutos. | Fluidez
-Feedback IA | 80% califican las respuestas como útiles. | Empatía Robby
-Retención | 50% de usuarios activos semanales. | Hábito educativo
-Simulaciones completadas | 70% completan al menos una simulación semanal. | Engagement
-Comunidad | 60% interactúan al menos una vez por semana. | Participación
-Privacidad | 100% de datos cifrados. | Confianza
+Exploración vocacional | Completa su perfil en menos de 5 min. | Fluidez
+Feedback IA | 80% califican respuestas como útiles. | Empatía Robby
+Retención | 50% usuarios activos semanales. | Hábito educativo
+Simulaciones completadas | 70% realizan al menos una semanal. | Engagement
+Comunidad | 60% interactúan semanalmente. | Participación
+Privacidad | 100% datos cifrados. | Confianza
