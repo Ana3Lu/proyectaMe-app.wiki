@@ -4,8 +4,8 @@ Las historias de usuario guían el desarrollo, asegurando que las funcionalidade
 
 ID | Como usuario... | Quiero... | Para...
 -- | -- | -- | --
-HU01 | Explorador | Participar en simulaciones vocacionales guiadas por Robby. | Descubrir qué profesiones me inspiran.
-HU02 | Aprendiz | Recibir retroalimentación personalizada tras cada simulación. | Identificar mis fortalezas y áreas de mejora.
-HU03 | Reflexivo | Tener charlas breves con Robby en modo reflexión. | Pensar sobre mis intereses y decisiones.
-HU04 | Comunitario | Compartir mis aprendizajes y leer los de otros. | Conectar y motivarme.
-HU05 | Premium | Acceder a simulaciones exclusivas y reportes detallados. | Profundizar en mi autoconocimiento.
+HU01 | Explorador | Participar en simulaciones vocacionales. | Descubrir profesiones que me inspiran.
+HU02 | Aprendiz | Recibir retroalimentación de Robby. | Identificar mis fortalezas.
+HU03 | Reflexivo | Tener charlas con Robby. | Pensar sobre mis decisiones y metas.
+HU04 | Comunitario | Compartir reflexiones con otros. | Conectar y motivarme.
+HU05 | Premium | Acceder a contenido avanzado. | Profundizar en mi desarrollo vocacional.
