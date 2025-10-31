@@ -1,8 +1,6 @@
 # 🌐 Portafolio de Ideas de Aplicaciones
 
-Este repositorio reúne ideas de aplicaciones innovadoras pensadas para resolver **necesidades reales en contextos locales**, priorizando el bienestar, la sostenibilidad y la conexión humana.
-
-Todas las ideas integran **IA aplicada**, modelos sostenibles y una visión centrada en el usuario.
+ProyectaMe surge dentro del portafolio de ideas donde se exploran soluciones digitales con impacto local, social y educativo.
 
 ---
 
