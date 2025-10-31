@@ -18,7 +18,7 @@ Frontend | Expo (React Native) | Interfaz móvil y simulaciones. | → HTTP/REST
 Backend | Supabase | Autenticación, progreso y comunidad. | ↔ REST / SQL
 Base de Datos | PostgreSQL | Almacenamiento cifrado y seguro. | ← SQL
 IA (Robby) | Gemini / Ollama | Procesamiento de texto y afinidades. | ← HTTP/REST
-API Externa | Google Books | Recomendaciones y lecturas. | ← HTTP/REST
+API Externa | Google Books | Recomendaciones, lecturas y recursos. | ← HTTP/REST
 
 
 #### Flujo técnico del MVP:
