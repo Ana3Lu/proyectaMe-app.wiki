@@ -82,3 +82,11 @@ Free | Gratuito | 3 simulaciones base, Robby limitado, comunidad pasiva. | $0 | 
 Plus | Paquete | Desbloquea nuevos ámbitos (Educación, Sostenibilidad, Gestión). | $5.999–$8.999 | Extender la exploración.
 Premium | Suscripción | Acceso total, Robby sin límites, retos mensuales, comunidad activa. | $11.999/mes | Acompañamiento profundo.
 Institucional (B2B) | Licencia | Panel docente, métricas grupales, análisis ético. | Según usuarios | Escalabilidad educativa.
+
+
+---
+### 🎨 Vista del Diseño (Figma Prototype)
+
+Puedes explorar distintas pantallas que integran la interfaz visual completa del MVP en Figma:
+
+[Ver Prototipo en Figma](https://www.figma.com/design/PVcTicuhInWJKXwdusKZqD/ProyectaMe?node-id=0-1&t=CK7waitYMHwM23I9-1)
