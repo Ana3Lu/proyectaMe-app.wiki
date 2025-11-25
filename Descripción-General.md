@@ -78,7 +78,7 @@ ProyectaMe adopta un **modelo híbrido y progresivo**, basado en tres pilares:
 
 Nivel | Tipo | Acceso | Costo estimado | Propósito
 -- | -- | -- | -- | --
-Free | Gratuito | 3 simulaciones base, Robby limitado, comunidad pasiva. | $0 | Descubrir el potencial de la app.
+Free | Gratuito | 5 simulaciones base, Robby limitado, comunidad pasiva. | $0 | Descubrir el potencial de la app.
 Plus | Paquete | Desbloquea nuevos ámbitos (Educación, Sostenibilidad, Gestión). | $5.999–$8.999 | Extender la exploración.
 Premium | Suscripción | Acceso total, Robby sin límites, retos mensuales, comunidad activa. | $11.999/mes | Acompañamiento profundo.
 Institucional (B2B) | Licencia | Panel docente, métricas grupales, análisis ético. | Según usuarios | Escalabilidad educativa.
